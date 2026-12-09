@@ -1,0 +1,33 @@
+
+# Permission and Ethics
+
+## Why Permission Matters
+
+Port scanning is a cybersecurity activity used to identify open ports on a system.
+
+Always get permission before scanning any computer, server, website or network.
+
+Scanning systems without permission may violate applicable laws, including India's Information Technology Act.
+
+## Rules for Safe Testing
+
+1. Scan only systems that you own.
+2. Get written permission before testing another person's system.
+3. Never scan websites or servers without authorization.
+4. Do not overload a server with too many scan requests.
+5. Use this project only for educational and authorized security testing.
+
+## Allowed Practice Targets
+
+The following targets may be used for practice:
+
+- `localhost` – Your own computer.
+- `scanme.nmap.org` – Official Nmap practice host. Use only occasional practice scans, a few scans per day, not hundreds.
+
+## README Note
+
+This project is created for educational purposes.
+
+All port scanning must be performed only on systems owned by the user or with written permission from the system owner.
+
+The developer is not responsible for unauthorized use of this tool.
